@@ -1,0 +1,96 @@
+.div1-2{
+	background-image: url(https://rowadbusiness.com/post/wp-content/uploads/%D8%B5%D9%88%D8%B1-%D8%AE%D9%84%D9%81%D9%8A%D8%A7%D8%AA-%D8%A8%D9%8A%D9%86%D9%83-%D9%88%D8%B1%D8%AF%D9%8A%D8%A9-pink-%D9%84%D9%84%D8%AC%D9%88%D8%A7%D9%84-%D8%B1%D8%A7%D8%A6%D8%B9%D8%A9-%D9%88%D8%AC.jpg);
+	border-radius: 20px;
+	background-repeat: no-repeat;
+	height: 600px;
+	background-size: cover;
+}
+#img{
+	height: 90px;
+	border-radius: 130px;
+	margin: 10px;
+}
+#text{
+	display: inline-block;
+}
+#h1{
+	margin: 20px;
+}
+#id1{
+	margin: 20px;
+	width: 60px;
+	height: 60px;
+}
+#id2{
+	margin: 20px;
+	width: 60px;
+	height: 60px;
+}
+#id3{
+	margin: 20px;
+	width: 60px;
+	height: 60px;
+}
+#id4{
+	margin: 20px;
+	width: 60px;
+	height: 60px;
+}
+#button{
+	width: 200px;
+	height: 70px;
+	border-radius: 20px;
+	border: black solid 5px;
+	background-color: #f7abd2;
+	margin-left: 100px;
+	font-size: 20px;
+}
+img:hover{
+	border: black solid 5px;
+}
+.photo{
+	margin-top: 30px;
+	width: 50px;
+	height: 60px;
+	display: inline-block;
+}
+.photo1{
+	margin-top: 30px;
+	width: 50px;
+	height: 60px;
+}
+.button1{
+	border-radius: 9px;
+	height: 40px;
+	width: 140px;
+	background-size: cover;
+}
+#Number1{
+    height: 30px;
+	width: 90px;
+}
+#text1{
+	margin-left: 30px;
+	font-size: 40px;
+	display: inline-block;
+	font-family: "freestyle script";
+}
+#Score1{
+	display: inline-block;
+	margin-left: 90px;
+	font-size: 40px;
+	font-family: "freestyle script";
+}
+#Score{
+	font-size: 30px;
+}
+#Num1{
+	margin: 50px;
+	font-size: 70px;
+	font-family: "freestyle script";
+}
+#Num2{
+	margin: 50px;
+	font-size: 70px;
+	font-family: "freestyle script";
+}
